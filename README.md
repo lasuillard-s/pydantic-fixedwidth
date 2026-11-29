@@ -6,11 +6,11 @@
 
 Custom Pydantic models for serializing and deserializing fixed-width data.
 
-## ✨ Features
+## Features
 
 This small Python package provides tools for working with fixed-width data and for serializing and deserializing it using Pydantic models.
 
-## 🚀 Quick Start
+## Quick Start
 
 Install this package with pip:
 
@@ -65,10 +65,10 @@ parsed_request = SomeRequest.parse_bytes(b)
 assert parsed_request == some_request
 ```
 
-## 💖 Contributing
+## Contributing
 
 Please see [CONTRIBUTING.md](./CONTRIBUTING.md) for information on contributing to this project.
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
